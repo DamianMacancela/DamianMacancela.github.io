@@ -2,490 +2,185 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos Técnicos — Damian Fabricio Macancela Caguana</title>
+    <meta name="description" content="Detalle técnico de los repositorios de código abierto de Damian Macancela: FinSecOps-EC, DriverTriage, EntraHunt, HuntKit, ZeroTrust Redact, LOPDP SaaS y Alerta Paute.">
     <meta name="google-site-verification" content="89gW7SaDpY0ZgRUkHqJefg6GS9ODzCINMI7hoIkqiLY" />
     <meta name="google-site-verification" content="OthQr-aknqXN6XvLkCIz8skaMbBlf4eg2h9qg8ZZjYM" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proyectos & Obras Técnicas de Damian Fabricio Macancela Caguana | Ciberseguridad & CivicTech</title>
-    <meta name="description" content="Repositorio central de obras técnicas, proyectos de ingeniería cívica y ciberdefensa financiera creados por Damian Fabricio Macancela Caguana en Ecuador under SENADI / Código Ingenios.">
-    <meta name="author" content="Damian Fabricio Macancela Caguana">
-    
-    <!-- Open Graph & SEO -->
-    <meta property="og:title" content="Obras & Proyectos de Ingeniería - Damian Fabricio Macancela Caguana">
-    <meta property="og:description" content="Explora las arquitecturas Zero Trust, motores de sanitización de PII, tableros CivicTech de Azuay y toolkits jurídicos LOPDP en repositorios abiertos.">
-    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://damianmacancela.github.io/proyectos.html">
+
+    <meta property="og:title" content="Proyectos Técnicos — Damian Macancela">
+    <meta property="og:description" content="Repositorios públicos de ciberseguridad defensiva, threat hunting en Windows/Entra ID y cumplimiento LOPDP.">
     <meta property="og:url" content="https://damianmacancela.github.io/proyectos.html">
+    <meta property="og:type" content="website">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --bg-color: #080911;
-            --card-bg: rgba(22, 27, 46, 0.6);
-            --text-color: #e8e6e3;
-            --text-muted: #9ba1b8;
-            --accent: #4ecdc4;
-            --accent-gold: #d4a574;
-            --accent-purple: #8678f9;
-            --border-glow: rgba(78, 205, 196, 0.25);
-        }
-
-        * { box-sizing: border-box; }
-
-        body {
-            background-color: var(--bg-color);
-            background-image: 
-                radial-gradient(at 0% 0%, rgba(78, 205, 196, 0.08) 0px, transparent 50%),
-                radial-gradient(at 100% 100%, rgba(134, 120, 249, 0.08) 0px, transparent 50%);
-            color: var(--text-color);
-            font-family: 'Inter', sans-serif;
-            line-height: 1.7;
-            margin: 0;
-            padding: 0;
-            font-size: 17px;
-            -webkit-font-smoothing: antialiased;
-            min-height: 100vh;
-        }
-
-        .container {
-            max-width: 1080px;
-            margin: 0 auto;
-            padding: 3rem 1.5rem;
-        }
-
-        nav {
-            margin-bottom: 2.5rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        nav a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 0.95rem;
-            font-weight: 500;
-            display: inline-flex;
-            align-items: center;
-            transition: all 0.3s ease;
-            padding: 0.4rem 1rem;
-            border-radius: 8px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            background: rgba(255, 255, 255, 0.02);
-        }
-
-        nav a:hover {
-            color: var(--text-color);
-            border-color: var(--accent);
-            box-shadow: 0 0 15px rgba(78, 205, 196, 0.2);
-            transform: translateY(-1px);
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 4rem;
-            padding: 3rem 2rem;
-            background: linear-gradient(135deg, rgba(22, 27, 46, 0.8), rgba(15, 19, 34, 0.9));
-            border: 1px solid rgba(212, 165, 116, 0.25);
-            border-radius: 20px;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-        }
-
-        h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: 3.2rem;
-            line-height: 1.15;
-            margin: 0 0 1rem 0;
-            background: linear-gradient(135deg, #ffffff 0%, var(--accent-gold) 50%, var(--accent) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .meta {
-            color: var(--text-muted);
-            font-size: 1.1rem;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .legal-badge {
-            display: inline-block;
-            margin-top: 1.2rem;
-            padding: 0.4rem 1rem;
-            background: rgba(212, 165, 116, 0.15);
-            border: 1px solid var(--accent-gold);
-            border-radius: 50px;
-            color: var(--accent-gold);
-            font-size: 0.85rem;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-        }
-
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(480px, 1fr));
-            gap: 2.5rem;
-            margin-bottom: 4rem;
-        }
-
-        @media (max-width: 768px) {
-            .projects-grid {
-                grid-template-columns: 1fr;
-            }
-            h1 { font-size: 2.3rem; }
-        }
-
-        .project-card {
-            background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 16px;
-            padding: 2.5rem;
-            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            backdrop-filter: blur(12px);
-        }
-
-        .project-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-6px);
-            box-shadow: 0 15px 35px rgba(78, 205, 196, 0.15);
-        }
-
-        .project-card.flagship {
-            border: 1px solid rgba(212, 165, 116, 0.4);
-            background: linear-gradient(145deg, rgba(22, 27, 46, 0.9), rgba(28, 22, 38, 0.7));
-        }
-
-        .project-card.flagship:hover {
-            border-color: var(--accent-gold);
-            box-shadow: 0 15px 35px rgba(212, 165, 116, 0.25);
-        }
-
-        .project-header h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.8rem;
-            margin: 0 0 1rem 0;
-            color: #ffffff;
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-        }
-
-        .project-tags {
-            display: flex;
-            gap: 0.5rem;
-            flex-wrap: wrap;
-            margin-bottom: 1.5rem;
-        }
-        
-        .project-tags span {
-            background: rgba(134, 120, 249, 0.18);
-            color: #b6b0ff;
-            padding: 0.25rem 0.75rem;
-            border-radius: 6px;
-            font-size: 0.78rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .project-card.flagship .project-tags span {
-            background: rgba(212, 165, 116, 0.18);
-            color: var(--accent-gold);
-        }
-
-        .project-body p {
-            color: #b0b6cc;
-            margin-bottom: 1.2rem;
-            font-size: 0.96rem;
-        }
-
-        .project-body h3 {
-            font-size: 1.05rem;
-            color: #ffffff;
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-            border-left: 3px solid var(--accent);
-            padding-left: 0.6rem;
-        }
-
-        .project-actions {
-            margin-top: 2rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .btn-repo {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            padding: 0.7rem 1.4rem;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            background: linear-gradient(135deg, var(--accent-purple), #5444d4);
-            color: #ffffff;
-            border: none;
-            box-shadow: 0 4px 15px rgba(134, 120, 249, 0.3);
-        }
-
-        .btn-repo:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(134, 120, 249, 0.5);
-            background: linear-gradient(135deg, #9689ff, #6252e0);
-        }
-
-        .btn-repo.gold {
-            background: linear-gradient(135deg, #d4a574, #b88651);
-            color: #0a0a1a;
-            box-shadow: 0 4px 15px rgba(212, 165, 116, 0.3);
-        }
-
-        .btn-repo.gold:hover {
-            background: linear-gradient(135deg, #e5ba8a, #c99661);
-            box-shadow: 0 6px 20px rgba(212, 165, 116, 0.5);
-        }
-
-        .btn-sec {
-            background: transparent;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            color: var(--text-color);
-        }
-
-        .btn-sec:hover {
-            border-color: var(--accent);
-            color: var(--accent);
-            background: rgba(78, 205, 196, 0.05);
-        }
-
-        footer {
-            text-align: center;
-            padding: 3rem 0 2rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            color: var(--text-muted);
-            font-size: 0.9rem;
-        }
-
-        footer strong { color: var(--text-color); }
-    </style>
-
-    <!-- Schema.org Profile & Repository Action Matrix -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Obras Técnicas y Proyectos de Ingeniería - Damian Fabricio Macancela Caguana",
-      "description": "Repositorio central de ciberseguridad financiera, CivicTech y derecho digital de Damian Fabricio Macancela Caguana.",
-      "url": "https://damianmacancela.github.io/proyectos.html",
-      "author": {
-        "@type": "Person",
-        "name": "Damian Fabricio Macancela Caguana",
-        "jobTitle": "Estudiante de Ciberseguridad (ITSA) y Derecho (UTPL)",
-        "worksFor": { "@type": "Organization", "name": "Consejo Tecnológico del Azuay & ITSA" }
-      }
-    }
-    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="container">
-        <nav>
-            <a href="index.html">← Volver al Portal Maestro</a>
-            <div style="display: flex; gap: 0.8rem;">
-                <a href="libro-codigo-resiliencia.html">📗 Libro Resiliencia</a>
-                <a href="manual-defensa-ciudadano-ecuatoriano.html">📘 Manual Cívico</a>
-                <a href="prensa-medios.html">📻 Sala de Prensa</a>
-                <a href="blog/index.html">📑 Bitácora Tecnológica</a>
-            </div>
-        </nav>
-
-        <header>
-            <h1>Obras, Arquitecturas & Proyectos de Ingeniería Tecnológica</h1>
-            <div class="meta">
-                Un ecosistema soberano donde la <strong>ciberdefensa bancaria (ITSA)</strong>, el <strong>rigor jurídico constitucional (UTPL)</strong> y la <strong>innovación pública cívica</strong> convergen en soluciones operatively demostradas.
-            </div>
-            <div class="legal-badge">⚖️ Todas las obras tuteladas por el SENADI y el Código Ingenios de Ecuador</div>
-        </header>
-
-        <div class="projects-grid">
-            
-            <!-- PROYECTO 1: ZEROTRUST REDACT -->
-            <article class="project-card flagship">
-                <div class="project-header">
-                    <h2>🛡️ ZeroTrustRedact Engine</h2>
-                    <div class="project-tags">
-                        <span>Ciberseguridad Bancaria</span>
-                        <span>Python Core</span>
-                        <span>NLP & PII Redaction</span>
-                        <span>LOPDP Ecuador</span>
-                    </div>
-                </div>
-                <div class="project-body">
-                    <p><strong>Motivación e Ingeniería:</strong> Con el rigor sancionador de la LOPDP en Ecuador, desarrollé desde cero un motor automatizado que identifica y elimina criptográficamente información personal (cédulas, RUCs, cuentas, historiales crediticios) en documentos financieros antes de su circulación pública o procesamiento judicial.</p>
-                    
-                    <h3>Arquitectura y Filosofía Zero Trust</h3>
-                    <p>A diferencia de soluciones comerciales que vulneran la soberanía cargando datos a nubes externas, ZeroTrustRedact ejecuta el 100% de la sanitización en <em>memoria RAM volátil</em>. Integra expresiones regulares diseñadas específicamente para documentos ecuatorianos sin escrituras residuales en disco de servidores no verificados.</p>
-                    
-                    <h3>Impacto Comprobado y Titularidad</h3>
-                    <p>Optimiza tiempos de auditoría en cooperativas del Azuay en un 80% y elimina riesgos de exfiltración accidental. Derechos de autor inalienables del creador originario al tenor de los Arts. 118 y 120 del Código Ingenios / SENADI.</p>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/DamianMacancela/ZeroTrustRedact-Engine" target="_blank" class="btn-repo gold">⚙️ Ver Código y Repositorio en GitHub</a>
-                    <a href="recursos-lopdp.html" class="btn-repo btn-sec">📑 Marco LOPDP</a>
-                </div>
-            </article>
-
-            <!-- PROYECTO 2: DLP FINANCIERA SEPS -->
-            <article class="project-card">
-                <div class="project-header">
-                    <h2>🔐 Arquitectura DLP Bancaria (SEPS)</h2>
-                    <div class="project-tags">
-                        <span>Data Loss Prevention</span>
-                        <span>Infraestructura Bancaria</span>
-                        <span>PowerShell Auditing</span>
-                        <span>Normativa SEPS</span>
-                    </div>
-                </div>
-                <div class="project-body">
-                    <p><strong>Desafío Institucional:</strong> A partir de la experiencia técnica y prácticas en el sector cooperativo de ahorro y crédito (+15,000 socios en el sur de Ecuador), se identificó la necesidad de diseñar controles DLP y auditorías para mitigar riesgos de fuga de información y cumplir con la normativa SEPS y LOPDP.</p>
-                    
-                    <h3>Triple Pilar de Ciberdefensa Transaccional</h3>
-                    <p>Diseñé y programé un modelo integral de protección que audita el flujo en tres dimensiones: <strong>Tránsito</strong> (Inspección profunda de paquetes TLS/DPI), <strong>Reposo</strong> (Auditoría continua con BitLocker TDE en bases de datos relacionales y rule 3-2-1-0) y <strong>Uso</strong> (Hardening de endpoints y bloqueo automatizado de puertos USB en terminales comerciales).</p>
-                    
-                    <h3>Auditoría y Reporte Automatizado</h3>
-                    <p>El repositorio incluye el script en PowerShell <code>seps_dlp_auditing.ps1</code> que verifica en tiempo real la integridad del cifrado e informa desviaciones a los comités de seguridad institucional y auditores externos de la SEPS.</p>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/DamianMacancela/DLP-Financiera-SEPS-Ecuador" target="_blank" class="btn-repo">💻 Ver Scripts & Framework DLP</a>
-                    <a href="blog/ciberseguridad-cooperativas.html" class="btn-repo btn-sec">📖 Artículo Técnico</a>
-                </div>
-            </article>
-
-            <!-- PROYECTO 3: CIVICTECH DASHBOARD GADS AZUAY -->
-            <article class="project-card flagship">
-                <div class="project-header">
-                    <h2>🏛️ Dashboard Cívico GADs Azuay</h2>
-                    <div class="project-tags">
-                        <span>Innovación Pública</span>
-                        <span>CivicTech & Datos Abiertos</span>
-                        <span>Cero Licencias Privativas</span>
-                        <span>Soberanía Tecnológica</span>
-                    </div>
-                </div>
-                <div class="project-body">
-                    <p><strong>Visión del Consejo Tecnológico:</strong> La opacidad financiera en los municipios y GADs de Cuenca y Azuay socava la confianza ciudadana al publicar presupuestos en formatos cerrados o depender de licencias privativas multimillonarias e inaccesibles al ciudadano de a pie.</p>
-                    
-                    <h3>El Modelo Abierto sin Gastos Innecesarios</h3>
-                    <p>Concebí este prototipo interactivo en tecnologías web abiertas (Vanilla CSS, JS y HTML5) conectadas a fuentes de datos abiertos municipales. Permite el rastreo visual e instantáneo de contratos públicos, partidas presupuestarias y avances de obra cívica por teléfono o computadora.</p>
-                    
-                    <h3>Ahorro Cívico para la Comunidad</h3>
-                    <p>Su adopción erradica el gasto público en licenciamientos extranjeros cerrados, liberando cientos de miles de dólares que retornan al bienestar del Azuay, garantizando control y auditoría cívicos plenos bajo la protección legal del SENADI.</p>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/DamianMacancela/Dashboard-Transparencia-GADs-Azuay" target="_blank" class="btn-repo gold">🌐 Ver Prototipo Cívico & Código</a>
-                    <a href="blog/innovacion-publica-azuay.html" class="btn-repo btn-sec">🏛️ Ensayo sobre GADs</a>
-                </div>
-            </article>
-
-            <!-- PROYECTO 4: LOPDP COMPLIANCE TOOLKIT -->
-            <article class="project-card">
-                <div class="project-header">
-                    <h2>⚖️ LOPDP Compliance Toolkit</h2>
-                    <div class="project-tags">
-                        <span>LegalTech Ecuador</span>
-                        <span>Derecho Digital UTPL</span>
-                        <span>Derechos ARCO JSON</span>
-                        <span>Auditoría DPIA</span>
-                    </div>
-                </div>
-                <div class="project-body">
-                    <p><strong>Fusión Jurisprudencia & Ciberseguridad:</strong> La verdadera efectividad del Derecho Digital no se logra con retórica abstracta, sino traduciendo los mandatos constitucionales y de la LOPDP en flujos informáticos inquebrantables dentro del código informático.</p>
-                    
-                    <h3>Suite Estandarizada de Defensa y ARCO</h3>
-                    <p>Este toolkit jurídico-técnico desarrollado por Damian Macancela proporciona esquemas JSON oficiales (<code>arco_intake_template.json</code>) para automatizar la recepción y tramitación de los Derechos ARCO (Acceso, Rectificación, Cancelación y Oposición) en empresas ecuatorianas.</p>
-                    
-                    <h3>Protección contra Telemercadeo Abusivo</h3>
-                    <p>Incorpora directrices resolutivas de amparo cívico para frenar el acoso de call centers y la venta ilegal de bases de datos crediticias bajo apercibimiento administrativo ante la Superintendencia de Protección de Datos Personales de Ecuador.</p>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/DamianMacancela/LOPDP-Compliance-Toolkit-Ecuador" target="_blank" class="btn-repo">⚖️ Descargar Kit Legal-Tech</a>
-                    <a href="recursos-lopdp.html" class="btn-repo btn-sec">🛡️ Central LOPDP</a>
-                </div>
-            </article>
-
-            <!-- PROYECTO 5: SOC & INCUBADORA HACKERS ÉTICOS TEC AZUAY -->
-            <article class="project-card">
-                <div class="project-header">
-                    <h2>🎓 Incubadora SOC — Tecnológico del Azuay</h2>
-                    <div class="project-tags">
-                        <span>Formación Ciberdefensa</span>
-                        <span>Laboratorio SOC Azuay</span>
-                        <span>Hackers Éticos</span>
-                        <span>Educación Soberana</span>
-                    </div>
-                </div>
-                <div class="project-body">
-                    <p><strong>Misión Educativa 2026-2030:</strong> Como líder institucional y directivo vinculado al Tecnológico del Azuay e ITSA, formulo un ecosistema de capacitación masiva para convertir a la juventud azuayana en el semillero soberano de defensa informática más potente de Hispanoamérica.</p>
-                    
-                    <h3>Laboratorios de Simulación y Análisis Táctico</h3>
-                    <p>El repositorio alberga el diseño académico (<code>soc_curriculum.md</code>) estructurado en tres módulos de alto rigor: Arquitectura Zero Trust & Ciberdefensa Bancaria, Aplicación Práctica de Derecho Digital (LOPDP/UTPL) y Desarrollo de Software Público Cívico sin dependencias privativas.</p>
-                    
-                    <h3>Desarrollo del Talento Sur Ecuatoriano</h3>
-                    <p>Una apuesta nacional e irrenunciable por la soberanía tecnológica, cerrando la brecha entre la universidad teórica y la trinchera real ante ataques cibernéticos contra infraestructura crítica.</p>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/DamianMacancela/SOC-Incubadora-Hackers-Eticos-Tec-Azuay" target="_blank" class="btn-repo">🎓 Ver Plan Curricular & Lab SOC</a>
-                    <a href="blog/tecnologico-azuay-incubadora-hackers-eticos.html" class="btn-repo btn-sec">📑 Manifiesto Académico</a>
-                </div>
-            </article>
-
-            <!-- PROYECTO 6: REPOSITORIO CENTRAL DE DERECHO DIGITAL & CIBERSEGURIDAD ECUADOR -->
-            <article class="project-card">
-                <div class="project-header">
-                    <h2>📚 Repositorios Centrales del Ecosistema</h2>
-                    <div class="project-tags">
-                        <span>Open Source Matrix</span>
-                        <span>Recursos Ecuador</span>
-                        <span>Jurisprudencia Latam</span>
-                        <span>GitHub Authority</span>
-                    </div>
-                </div>
-                <div class="project-body">
-                    <p><strong>Acceso Total al Conocimiento:</strong> Complementando las obras de software y legal-tech, mantengo activos en GitHub repositorios comunitarios que agregan normativas locales, reportes del CSIRT ecuatoriano y documentación técnica especializada de libre consulta para la academia y el sector público.</p>
-                    
-                    <h3>Colección del Arsenal Tecnológico</h3>
-                    <p>Acceso directo a <code>cybersecurity-ecuador-resources</code> y <code>derecho-digital-latam</code>, junto con los repositorios espejo de los libros oficiales <em>El Código de la Resiliencia</em> y el <em>Manual de Defensa Digital y Ciber-Soberanía del Ciudadano Ecuatoriano</em>.</p>
-                    
-                    <h3>Transparencia y Autoridad Digital</h3>
-                    <p>Un historial inquebrantable de aportes técnicos de Damian Fabricio Macancela Caguana al servicio de la modernización cívica e institucional de la República del Ecuador.</p>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/DamianMacancela/cybersecurity-ecuador-resources" target="_blank" class="btn-repo">🛡️ Recursos Ciberseguridad</a>
-                    <a href="https://github.com/DamianMacancela/derecho-digital-latam" target="_blank" class="btn-repo btn-sec">⚖️ Derecho Digital Latam</a>
-                </div>
-            </article>
-
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Damian Macancela</a>
+            <button class="mobile-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+                <li><a href="index.html#experiencia">Formación</a></li>
+                <li><a href="proyectos.html" class="active-link">Proyectos</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="index.html#contacto" class="nav-cta">Contacto</a></li>
+            </ul>
         </div>
+    </nav>
 
-        <footer>
-            <p>© 2026 <strong>Damian Fabricio Macancela Caguana</strong> (Fabricio Macancela) — Cuenca, Azuay, Ecuador.<br>
-            Estudiante de Ciberseguridad (ITSA), Estudiante de Derecho (UTPL) y Miembro del Consejo del Tecnológico del Azuay.<br>
-            ⚖️ Todas las creaciones, códigos informáticos, metodologías cívicas y textos explicativos de este portal son obras protegidas bajo el <strong>Código Orgánico de la Economía Social de los Conocimientos, Creatividad e Innovación (Código Ingenios)</strong> de Ecuador y los registros oficiales ante el <strong>SENADI</strong>. Todos los derechos morales son inalienables, imprescriptibles e irrenunciables.</p>
-        </footer>
+    <header class="hero" style="padding: 4rem 0 3rem;">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-kicker">Repositorios Verificables en GitHub</span>
+                <h1>Proyectos Técnicos</h1>
+                <p class="hero-desc">Cada proyecto reúne código fuente, documentación técnica y pruebas reproducibles desarrolladas como estudiante de Ciberseguridad (ITSA) y Derecho (UTPL).</p>
+            </div>
+        </div>
+    </header>
 
-    </div>
+    <main class="section">
+        <div class="container">
+            <div class="grid-2">
+                <article class="card project-card">
+                    <div>
+                        <h3>FinSecOps-EC</h3>
+                        <div class="tags" style="margin-bottom: 0.9rem;">
+                            <span>KQL / Sentinel</span>
+                            <span>Python SOAR</span>
+                            <span>T-SQL / Ledger</span>
+                            <span>LOPDP / SEPS</span>
+                        </div>
+                        <p><strong>Problema:</strong> Integrar controles de seguridad técnica en entornos financieros con evidencia auditable bajo la LOPDP y normativa de la SEPS.</p>
+                        <p><strong>Implementación:</strong> Reglas ModSecurity (mitigación de credential stuffing <code>T1110</code> y soporte OAuth 2.0 DPoP RFC 9449), políticas Cilium L4/L7, scripts T-SQL de enmascaramiento dinámico (DDM), Row-Level Security y SQL Ledger, cinco reglas KQL (incluyendo UEBA y AiTM), motor SOAR en Python sin dependencias externas con sellado SHA-256 / árbol de Merkle, salida STIX 2.1, simulador de ataque y pruebas <code>unittest</code> en CI.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/DamianMacancela/FinSecOps-EC" target="_blank" rel="noopener"><i class="fab fa-github"></i> Ver código en GitHub &rarr;</a>
+                        <a href="https://github.com/DamianMacancela/FinSecOps-EC/releases" target="_blank" rel="noopener">Release v1.1.0</a>
+                    </div>
+                </article>
 
+                <article class="card project-card">
+                    <div>
+                        <h3>DriverTriage</h3>
+                        <div class="tags" style="margin-bottom: 0.9rem;">
+                            <span>PowerShell</span>
+                            <span>C# (In-Memory)</span>
+                            <span>PE64 / BYOVD</span>
+                            <span>Pester CI</span>
+                        </div>
+                        <p><strong>Problema:</strong> Las listas reactivas (LOLDrivers / Microsoft Blocklist) solo bloquean hashes ya conocidos de drivers vulnerables en kernel Windows (<code>T1068</code>).</p>
+                        <p><strong>Implementación:</strong> Herramienta de solo lectura (sin código de explotación) que compila en memoria un parser PE en C# (<code>Private/PEParser.cs</code>) para analizar headers DOS/NT, tablas de importación (<code>MmMapIoSpace</code>, <code>ZwTerminateProcess</code>), secciones RWX y resolución dinámica (<code>MmGetSystemRoutineAddress</code>). Incluye evaluación formal (Recall@K), generación de políticas WDAC en modo auditoría y suite Pester en GitHub Actions.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/DamianMacancela/DriverTriage" target="_blank" rel="noopener"><i class="fab fa-github"></i> Ver código en GitHub &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div>
+                        <h3>EntraHunt</h3>
+                        <div class="tags" style="margin-bottom: 0.9rem;">
+                            <span>PowerShell</span>
+                            <span>Microsoft Graph API</span>
+                            <span>Entra ID</span>
+                            <span>Pester CI</span>
+                        </div>
+                        <p><strong>Problema:</strong> Correlacionar señales de compromiso en identidades de la nube antes de que escalen a acceso persistente.</p>
+                        <p><strong>Implementación:</strong> Módulo PowerShell para recolectar eventos de inicio de sesión, reglas sospechosas en buzones y permisos OAuth2 mediante Microsoft Graph API, detectando password spraying y fatiga MFA. Integra módulo opcional de triaje asistido (Claude/Ollama) con seudonimización local mediante regex para evitar exponer correos o IPs reales.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/DamianMacancela/EntraHunt" target="_blank" rel="noopener"><i class="fab fa-github"></i> Ver código en GitHub &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div>
+                        <h3>HuntKit</h3>
+                        <div class="tags" style="margin-bottom: 0.9rem;">
+                            <span>PowerShell 7</span>
+                            <span>WMI / CIM</span>
+                            <span>Registry</span>
+                            <span>Pester CI</span>
+                        </div>
+                        <p><strong>Problema:</strong> Validar reglas de detección y detectar modificaciones no autorizadas en mecanismos de persistencia de endpoints Windows.</p>
+                        <p><strong>Implementación:</strong> Toolkit modular que captura líneas base en JSON de rutas críticas (Run Keys, Tareas Programadas y suscripciones WMI), detecta derivas contra el estado limpio y permite simular/limpiar artefactos de persistencia en laboratorios controlados.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/DamianMacancela/HuntKit" target="_blank" rel="noopener"><i class="fab fa-github"></i> Ver código en GitHub &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div>
+                        <h3>ZeroTrust Redact</h3>
+                        <div class="tags" style="margin-bottom: 0.9rem;">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>Web Workers</span>
+                            <span>LOPDP</span>
+                        </div>
+                        <p><strong>Problema:</strong> El riesgo de subir documentos con cédulas, cuentas o historiales clínicos a herramientas web en la nube para ocultarlos.</p>
+                        <p><strong>Implementación:</strong> Aplicación web cuyo procesamiento de PDF e imágenes se ejecuta localmente en el navegador del usuario mediante Web Workers (<code>pdf-worker.js</code>, <code>pdf-lib</code>, <code>tesseract.js</code>), evitando transmitir el archivo original a servidores externos y generando un resumen local con hash SHA-256.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/DamianMacancela/ZeroTrust" target="_blank" rel="noopener"><i class="fab fa-github"></i> Ver código en GitHub &rarr;</a>
+                        <a href="https://zerotrust-redact.vercel.app" target="_blank" rel="noopener">Demo web</a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div>
+                        <h3>LOPDP Compliance SaaS (Prototipo)</h3>
+                        <div class="tags" style="margin-bottom: 0.9rem;">
+                            <span>Next.js 14</span>
+                            <span>PostgreSQL</span>
+                            <span>Docker</span>
+                            <span>Python</span>
+                        </div>
+                        <p><strong>Problema:</strong> Centralizar el inventario de tratamientos (RAT) y plazos legales de atención de derechos ARSOP+ bajo la LOPDP ecuatoriana.</p>
+                        <p><strong>Implementación:</strong> Prototipo full-stack y stack self-hosted con esquema PostgreSQL, flujos de automatización (<code>arsop_workflow_n8n.json</code>), scripts de descubrimiento de PII en Python (<code>discovery_engine.py</code>) e infraestructura en Docker Compose.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/DamianMacancela/lopdp-compliance-saas" target="_blank" rel="noopener"><i class="fab fa-github"></i> Ver código en GitHub &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div>
+                        <h3>Alerta Paute</h3>
+                        <div class="tags" style="margin-bottom: 0.9rem;">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>Pytest</span>
+                            <span>CivicTech</span>
+                        </div>
+                        <p><strong>Problema:</strong> Agilizar la recepción y clasificación de reportes ciudadanos ante incendios forestales y deslizamientos en el cantón Paute.</p>
+                        <p><strong>Implementación:</strong> Aplicación web en FastAPI donde el reporte ciudadano pasa por una clasificación preliminar por reglas (con apoyo opcional de IA) y exige validación humana de un técnico en panel administrativo antes de publicarse en el mapa.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/DamianMacancela/alerta-paute" target="_blank" rel="noopener"><i class="fab fa-github"></i> Ver código en GitHub &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <span>Damian Fabricio Macancela Caguana · Cuenca, Ecuador</span>
+            <span><a href="index.html">Inicio</a> · <a href="cv.html">Hoja de Vida</a> · <a href="about.html">Sobre mí</a></span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
